@@ -17,7 +17,7 @@ Enter each project fact **once**, and watch every schedule, invoice, register, a
 
 > ### Choose Your Starting Point
 >
-> - 🌐 **Want to see the linked logic work first? (Free · 60 Seconds · No Signup):** [**Launch the Interactive Web Demo**](https://hyvoid.github.io/construction-project-management-excel/) to test how budgets, variations, holdbacks, and cash runway move together in real time.
+> - 🌐 **Want to see the linked logic work first? (Free · 60 Seconds · No Signup):** [**Launch the Interactive Web Demo**](https://hyvoid.github.io/construction-project-management/) to test how budgets, variations, holdbacks, and cash runway move together in real time.
 > - 📥 **Ready to standardize your active and future projects?** [**See Full Module Walkthrough & Download the Complete Excel Workbook on Theseus Workshop**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management) — unlocked offline `.xlsx` command center, reusable across unlimited projects, actively maintained by Theseus Workshop.
 > - 📖 **Trying to figure out why a profitable job still feels chaotic or cash-tight?** Start with the **4 Industry Blind Spots** below.
 
@@ -185,7 +185,7 @@ We believe real professional trust starts with honesty. No single Excel workbook
 > ### Ready to Trade Spreadsheet Chaos for Calm, Repeatable Project Control?
 >
 > - 👉 **Get the Complete Offline Excel Workbook:** [**See Full Walkthrough, Pricing & Instant Download on Theseus Workshop**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management) *(One-Time Purchase · Reusable Across Unlimited Projects · 30-Day Money-Back Guarantee)*
-> - 🌐 **Still Exploring? Test the Logic Free First:** [**Open the 60-Second Interactive Web Demo**](https://hyvoid.github.io/construction-project-management-excel/)
+> - 🌐 **Still Exploring? Test the Logic Free First:** [**Open the 60-Second Interactive Web Demo**](https://hyvoid.github.io/construction-project-management/)
 
 ---
 
