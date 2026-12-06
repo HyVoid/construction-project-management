@@ -242,9 +242,7 @@ Browse our complete library spanning **construction, cash flow, supply chain, le
 <summary><strong>Click to expand: Complete 14-Worksheet Map, Formula Reference, Validation Guardrails & Static Tab Preview (For Technical Reviewers & Excel Practitioners)</strong></summary>
 
 ### Read-Only Tab Structure Preview (Layout Map Only)
-Want to inspect the worksheet layout before downloading? [**View the Read-Only Google Sheets Structural Preview**](https://docs.google.com/spreadsheets/d/1TyXGVYvJSKLi2AHYJjCC-MMfILjwhHcE/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
-> **Compatibility Note:** This Google Sheets link is provided *strictly* as a visual map of the tab organization. Because Google Sheets does not natively support several modern Microsoft Excel functions used in the calculation engine, the online viewer may show `#NAME?` or layout shifts. The downloaded `.xlsx` workbook runs cleanly and error-free in **Microsoft Excel**.
 
 ---
 
