@@ -1,108 +1,62 @@
+# Construction Project Management & Cash Flow Excel Template — Lightweight PMO Workbook for Budget, Progress Billing, Holdback, Change Orders & Invoicing
 
-# Construction Project Management & Cash Flow Excel Template (Free Web Demo) — Lightweight PMO System for Budget, Progress Billing, Holdback, Change Orders, Auto-Invoicing & Cash Flow
-<img width="2880" height="1428" alt="image" src="https://github.com/user-attachments/assets/5c299a89-204b-4cde-a4a2-1851375b573c" />
+<img width="2880" height="1428" alt="Construction Project Management & Cash Flow Excel Template Dashboard Preview" src="https://github.com/user-attachments/assets/5c299a89-204b-4cde-a4a2-1851375b573c" />
 
-
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License: Apache 2.0 (Docs & Demo)](https://img.shields.io/badge/License-Apache%202.0%20(Docs%20%26%20Demo)-blue.svg)](LICENSE)
 ![Format: Offline Excel Workbook](https://img.shields.io/badge/Format-Offline%20Excel%20(.xlsx)-1E3A8A.svg)
-![Interactive Demo: Free in Browser](https://img.shields.io/badge/Web%20Demo-Free%20in%20Browser-217346.svg)
-![Status: Actively Maintained Flagship](https://img.shields.io/badge/Status-Actively%20Maintained%20Flagship-0F766E.svg)
+![Browser Trial: Interactive Workflow Demo](https://img.shields.io/badge/Browser%20Trial-Interactive%20Workflow%20Demo-217346.svg)
+![Status: Actively Maintained](https://img.shields.io/badge/Status-Actively%20Maintained-0F766E.svg)
 
+A reusable, offline **Microsoft Excel (`.xlsx`)** project control and cash flow workbook built for **Construction Management (CM) firms, small and mid-sized general contractors, independent builders, project managers, and owner's representatives**.
 
-**Run every construction project with big-company discipline—without paying $10,000/year for enterprise ERP software, rebuilding fragile spreadsheets from scratch on every new job, or spending weekends fixing broken formulas.**
+Designed as a lightweight PMO (Project Management Office) operating workbook across **14 linked worksheets**, it connects project setup, budget vs. committed and actual cost control, milestones, Schedule of Values (SOV) progress billing, holdback (retainage), change orders, contractor payment certifications, client receipts, auto-numbered invoices, a centralized document register, and rolling cash flow forecasts inside one unified data model. Enter each project record once in clean input tables, and review synchronized schedules, invoices, and executive KPIs without rebuilding spreadsheets from scratch on every new job.
 
-This is not just another isolated budget sheet. Designed from the ground up as a **reusable, lightweight PMO (Project Management Office) operating system in Excel**, this workbook connects **project setup, budget vs. actual cost control, milestones, progress billing (SOV), holdback (retainage), change orders, contractor certifications & payments, client receipts, auto-numbered invoices, document registers, and rolling cash flow forecasts** inside one unified data model.
-
-Enter each project fact **once**, and watch every schedule, invoice, register, and executive KPI update together—giving **Construction Management (CM) firms, small & mid-sized contractors, independent builders, and hands-on PMs** instant, boardroom-ready clarity right out of the box.
-
-> ### Choose Your Starting Point
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/construction-project-management/) — Explore a representative workflow showing how contract budgets, variations, holdbacks, and cash runway interact in your browser. This experience demonstrates the core decision logic; it does not include the full 14-module analysis, editable registers, or invoice generation capabilities of the Excel workbook.
 >
-> - 🌐 **Want to see the linked logic work first? (Free · 60 Seconds · No Signup):** [**Launch the Interactive Web Demo**](https://hyvoid.github.io/construction-project-management/) to test how budgets, variations, holdbacks, and cash runway move together in real time.
-> - 📥 **Ready to standardize your active and future projects?** [**See Full Module Walkthrough & Download the Complete Excel Workbook on Theseus Workshop**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management) — unlocked offline `.xlsx` command center, reusable across unlimited projects, actively maintained by Theseus Workshop.
-> - 📖 **Trying to figure out why a profitable job still feels chaotic or cash-tight?** Start with the **4 Industry Blind Spots** below.
+> **Use the Excel workbook:** [View full walkthrough & get the Complete Offline Excel Workbook](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management) — One-time purchase for the unlocked `.xlsx` workbook, reusable across unlimited projects and backed by a 30-day money-back guarantee.
 
 ---
 
-## Why "Profitable" Construction Jobs Still Spiral Into Cash & Admin Chaos (4 Blind Spots Most Beginners Miss)
+## Browser Demo vs. Complete Excel Workbook at a Glance
 
-Whether you are running a small Construction Management (CM) firm, managing your first full build, or operating as an independent contractor, you have probably hit this exact wall:
+This product is offered as one **Complete Offline Excel Workbook (`.xlsx`)**, paired with a free **Browser Demo** on GitHub Pages. The Browser Demo is a limited trial experience designed to help you see how the commercial factors interact before purchasing; all full project tracking, registers, invoicing, and local project reuse take place in the Microsoft Excel workbook.
 
-> *"Our bid had a solid 15% margin, the site is moving, and we are billing on schedule—so why is cash suddenly tight, why are we re-typing invoice numbers in Word at midnight, and why can't I answer a simple budget question in 30 seconds?"*
-
-In construction, **paper profit, certified progress, actual cash, and contractual obligations do not move at the same speed**. Basic bookkeeping tools and disconnected spreadsheets only show fragments of what *already happened*—after your margin or cash buffer has quietly leaked away.
-
-Here are the **4 commercial blind spots** behind most small-firm project stress—and the industry rules built directly into this workbook to eliminate them:
-
-### 1. The "Static Contract" Blind Spot (Change Order Drift)
-- **What usually happens:** You keep tracking `% complete` and remaining billing against the *original signed contract*—or worse, you count *verbal/unapproved* client extras as expected revenue.
-- **Why it breaks your project:** On a **$400,000** project with **$30,000** in approved variations and **$15,000** in unapproved site requests, working off a stale baseline distorts your true margin and leaves you financing scope creep out of pocket.
-- **The Industry Rule Built In:** Every scope change lives in a structured **Change Order Register** (`Approval Status + Financial Impact`). Only **approved** variations automatically roll into your **Revised Contract Value** (`Original Contract + Approved VOs`); pending requests stay quarantined until signed.
-
-### 2. The "Invoice = Cash" Blind Spot (The Holdback / Retainage Trap)
-- **What usually happens:** You certify a **$50,000** progress claim (Schedule of Values / SOV) and treat $50,000 as spendable cash for next month's subcontractor bills—while tracking holdback release dates in scattered emails.
-- **Why it breaks your project:** Standard construction contracts require **Holdback (Retainage)**—typically **5% to 10%** withheld from every certified draw until substantial completion or statutory release. On a $50,000 claim at 10%, **$5,000 stays locked**. Ignoring holdbacks silently punches a 10% hole in your working capital and risks missed release claims at closeout.
-- **The Industry Rule Built In:** Every progress claim automatically splits **Certified Value**, **Holdback Accrued / Released / Remaining**, and **Net Collectible Receivable** (`Certified Amount - Holdback - Prior Receipts`), with dedicated tracking for holdback percentages and release dates.
-
-### 3. The "Rearview Mirror" Blind Spot (Approved/Committed Cost vs. Paid Cost)
-- **What usually happens:** You monitor budget health by adding up contractor and supplier invoices you have *already paid*.
-- **Why it breaks your project:** Contractor invoices and payment certificates often lag **30 to 60 days** behind actual site commitments. Looking only at paid bills hides an **$18,000 trade overrun** until you are already legally committed to paying it.
-- **The Industry Rule Built In:** Every trade or cost category tracks **Budget**, **Approved / Committed Cost**, **Actual Cost**, and **Remaining Budget** side by side—flagging budget variances early before you certify or commit the next package.
-
-### 4. The "Paper Margin" Blind Spot (Cash Timing Mismatch)
-- **What usually happens:** Your overall project margin looks healthy on paper, so you approve early material buyouts or contractor releases without checking exact client receipt timing.
-- **Why it breaks your project:** Subcontractors expect payout in **15–30 days**, while client progress invoices can take **45–60 days** to clear. Even a profitable job stalls when outgoing payables peak two weeks before incoming client receipts land.
-- **The Industry Rule Built In:** Incurred costs, contractor payment approvals, client invoices, due dates, and actual receipts feed straight into one **Cash Flow Summary & Forecast** (`Opening Cash + Expected Receipts - Scheduled Payments = Projected Cash Position`), exposing liquidity gaps weeks ahead.
-
----
-
-## Why Understanding the Rules Isn't Enough: The "DIY Spreadsheet Trap"
-
-Once you see those rules, it is tempting to think: *"That makes complete sense—I'll just add a few tabs to my existing Excel sheet this weekend."*
-
-Here is why homemade construction trackers break down halfway through a real project: **construction control is not a pile of independent checklists—it is a single connected system where one site event triggers 6+ downstream financial updates at once.**
-
-When you are wearing five hats on site, knowing the principle is easy—**remembering to update every cross-linked sheet without double-counting, misnumbering an invoice, or breaking a `SUM` range is where DIY spreadsheets silently fail:**
-
-| 1 Real-World Event on Site | What Must Update Together Automatically | What Usually Breaks in a DIY Spreadsheet |
+| Capability / Component | Browser Demo *(Trial Experience)* | Complete Excel Workbook (`.xlsx`) |
 |---|---|---|
-| **Client approves a $20K Change Order** | Revised Contract Value, trade budget, SOV remaining billing, projected holdback, and Executive Dashboard KPIs. | Budget updates, but billing denominator stays stuck on the old contract—quietly distorting `% complete` and margin. |
-| **You certify Month 4 Progress Billing** | Cumulative billing, current-period net billing (excluding prior claims), holdback deduction, sequential invoice number, and AR balance. | Prior claims get double-counted, holdback is calculated on the wrong base, or Word/PDF invoices get manually misnumbered. |
-| **A contractor submits a payment claim** | Contractor Payment Register, certification status, cost code remaining budget, and scheduled 30-day cash outflow. | Data is typed into three separate sheets (or forgotten until paid), leaving management blind to upcoming cash commitments. |
-| **Client delays payment by 2 weeks** | Overdue invoice status, updated cash position, and safe spending ceiling for the next 30 days. | Bank balance looks "fine today," causing you to approve an optional buyout that triggers a cash crunch next Friday. |
-
-**Single Entry, Zero Copy-Paste:** This workbook replaces fragile manual juggling with a **unified data model**. You enter project records once in clean input tables; every budget variance, holdback balance, invoice draft, and cash forecast updates automatically.
-
----
-
-## See Cross-Factor Control in Action: A 60-Second Commercial Decision
-
-Imagine you are managing a **7-month commercial fit-out / custom build**, entering **Month 4**. A supplier offers a discount if you approve a **$22,000 optional early material buyout** today. **Should you sign the PO now, or wait?**
-
-Looking casually at your bank balance (**$68,000 cash on hand**), remaining contract (**$170,000 left to bill**), and **15% gross margin**, your gut says: *"Plenty of cash and strong margin—go for it."*
-
-Now look at what appears on one screen when all commercial factors interlock:
-
-| Decision Factor | Live Project Snapshot | What a Gut-Check Sees | What the Unified Workbook Reveals |
-|---|---:|---|---|
-| **Revised Contract (Base + Approved VOs)** | **$480,000** | $450K base + $30K approved VOs | True baseline locked (*$18K pending VO excluded until formally approved*). |
-| **Budget vs. Approved / Committed Cost** | **$408K / $312K** | 76.5% committed; $245K paid so far | Trade costs are on track—no hidden cost-code overruns yet. |
-| **Certified Progress Billing (SOV)** | **$310,000** | ~65% billed; $170K remaining | Billing pace aligns cleanly with project milestones. |
-| **Holdback / Retainage Withheld (10%)** | **$31,000** | Often ignored in rough cash math | **$31K is earned on paper, but legally locked until release date.** |
-| **Client Cash Actually Received** | **$235,000** | — | Net collectible billed is $279K—leaving **$44K still unpaid by the client**. |
-| **Cash on Hand vs. 30-Day Payables** | **$68,000 / $56,000** | "$68K in the bank feels safe" | Only a **$12,000 safety buffer** remains if the client's $44K draw slips by 2 weeks. |
-
-### The Result: One Calm, Data-Backed Call in 60 Seconds
-Approving that $22,000 buyout today pushes upcoming cash outflows to **$78,000** against **$68,000** in the bank—triggering a **-$10,000 cash crunch** if the client's payment clears even slightly late. Instead of scrambling for short-term credit, you calmly **hold the optional buyout for 10 days until the $44K client receipt lands**.
-
-*One calm decision like that pays for a standardized project control system a hundred times over.*
+| **Best For** | Exploring a representative KPI and cross-factor cash flow walkthrough in ~60 seconds | Running active and future construction projects from contract award to closeout |
+| **Access & Commercial Terms** | Free in browser (no signup required) | Small one-time purchase on [Theseus Workshop](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management) · instant download · 30-day money-back guarantee |
+| **Offline Use & Data Handling** | Browser preview session *(do not enter confidential production data without independently reviewing current privacy terms)* | **100% local offline `.xlsx` file** for Microsoft Excel (Windows & Mac); project pricing, vendor rates, and margins stay on your device |
+| **Save & Reuse Across Projects** | Preview session only; resets in browser | Save a master template with your company defaults and **reuse across unlimited projects** |
+| **Core Financial & Cash Flow Logic** | Representative interactive preview of budget, VO, holdback, and cash runway linkages | Full unified 14-worksheet data model with unlocked formulas and validation guardrails |
+| **Project Baseline & Cost Control** | — *(not editable as full registers)* | `Parameters`, `Project Setup`, `Budget` (CSI or custom trades), `Milestones`, and `Actual Costs` |
+| **Commercial Registers (SOV, VOs, AP/AR & Holdback)** | — *(representative summary only)* | `Change Orders`, `Progress Billing`, `Holdback`, `Contractor Payments`, and `Client Receipts` |
+| **Operational & Executive Outputs** | Interactive KPI & dashboard preview only | `Cash Flow` forecast, `Document Register`, print/PDF-ready auto-numbered `Invoice Template`, and `Executive Dashboard` |
+| **License Scope** | Documentation & demo source code under Apache 2.0 | Commercial workbook license terms shown at checkout |
 
 ---
 
-## More Than a Cash Flow Sheet: A Reusable Lightweight PMO in 14 Linked Modules
+## What It Helps You Track
 
-Most small construction teams suffer from **"New-Project Groundhog Day"**: every time you win a new job, you duplicate an old folder, rip apart last year's spreadsheet, delete stray numbers, and hope you didn't break a formula.
+Construction projects rarely fail because a team forgot to track one number—they stall because contract values, committed costs, progress claims, holdbacks, and cash timing drift out of sync. The Excel workbook maps each recurring commercial question to structured inputs, automated links, and clear outputs:
 
-This workbook was engineered to give small firms a **repeatable standard operating system**—so you configure your rules once, reuse the exact same clean template across every future job, and deliver Tier-1 professionalism on a small-business budget.
+| User Question / Operational Problem | What the Workbook Handles | Result or Decision Supported |
+|---|---|---|
+| **What is our real contract value after scope changes?** | Logs every scope change in `Change Orders` with formal approval status and financial impact; rolls only approved variations into the baseline. | Separates **Revised Contract Value** (`Original Contract + Approved VOs`) from quarantined pending requests so `% complete` and margin stay accurate. |
+| **Are trades drifting over budget before invoices are paid?** | Tracks `Budget`, approved/committed costs, `Actual Costs`, and remaining budget side by side by CSI MasterFormat or plain-English trade categories. | Flags trade overruns early before you certify or commit the next contractor package. |
+| **How much can we bill this period without double-counting?** | Calculates Schedule of Values (SOV) progress in `Progress Billing` (`Previous Certified + Current Period = Cumulative Billing`) against the revised contract. | Produces accurate current-period net billing and remaining contract value. |
+| **How much earned money is actually locked in holdback (retainage)?** | Splits every certified claim in `Holdback` into certified value, accrued retainage, release dates, released amounts, and remaining balance. | Prevents treating locked retainage as spendable cash and tracks release milestones at closeout. |
+| **How do we issue clean invoices without manual Word typos?** | Pulls verified progress billing, cumulative totals, holdback deductions, and sequential invoice IDs directly into `Invoice Template`. | Generates consistent, print/PDF-ready client invoices via standard Excel export with no complex macros. |
+| **Will we hit a cash crunch over the next 30–60 days?** | Feeds contractor payment certifications (`Contractor Payments`), client invoice due dates and receipts (`Client Receipts`), and incurred costs into `Cash Flow`. | Shows opening cash, expected inflows, scheduled payables, and rolling projected liquidity weeks ahead. |
+| **Is a job falling behind schedule as well as over budget?** | Links key delivery dates and monthly `% complete` in `Milestones` alongside progress billing and cost variance on `Executive Dashboard`. | Lets management compare schedule progress against billing pace and budget burn on one screen. |
+| **Where is the latest drawing, variation, or payment certificate?** | Maintains a centralized `Document Register` indexing drawings, contracts, variations, certificates, and invoices with current status. | Provides fast auditability for owners, lenders, and internal reviews without digging through email threads. |
+
+*Note: The Browser Demo illustrates how selected KPIs and cash flow outputs react to changing inputs; all 14 operational registers, validation checks, and print-ready invoice outputs require the Excel workbook.*
+
+---
+
+## Quick Start Workflow
+
+The workbook separates one-time configuration from recurring weekly updates so you can reuse the exact same clean master file on every new build:
 
 ```text
   [1. Parameters & Setup]  ──▶  [2. Plan & Baseline]  ──▶  [3. Weekly Logs (Single Entry)]  ──▶  [4. Executive Outputs]
@@ -111,144 +65,125 @@ This workbook was engineered to give small firms a **repeatable standard operati
   numbering rules               Document Register          Contractor & Client Payments           & Rolling Cash Flow
 ```
 
-### 3 Everyday Time-Savers That Instantly Make Your Team Look Like Pros
-Beyond core budget and cash flow control, this lightweight PMO includes three high-impact operational modules that eliminate hours of repetitive admin work every week:
+1. **Configure company defaults (`Parameters` & `Project Setup`):** Set your company details, tax rates, default holdback percentage, and sequential invoice numbering rules once to create a reusable master template. For each new job, enter client details, original contract sum, and key project dates.
+2. **Establish the project baseline (`Budget`, `Milestones` & `Document Register`):** Enter your approved trade budget using CSI MasterFormat codes or your own plain-English trade categories, add key project milestones, and log initial baseline contracts and drawings.
+3. **Log site activity once as it happens (Operational Logs):** Record incurred costs (`Actual Costs`), scope changes (`Change Orders`), certified progress draws (`Progress Billing` and `Holdback`), subcontractor payment claims (`Contractor Payments`), and client invoice dates and payments (`Client Receipts`). Dropdown validation keeps codes and vendor names consistent across tabs.
+4. **Review live dashboards, cash runway & issue invoices (`Cash Flow`, `Invoice Template` & `Executive Dashboard`):** Check budget variances, overdue receivables, upcoming contractor payables, and projected cash runway before approving commitments, then print or **Save as PDF** directly from the auto-populated `Invoice Template`.
 
-1. **Auto-Numbered `Invoice Template` (Stop Fighting Word & Duplicate Numbers):**  
-   Pulls your certified progress billing, cumulative totals, holdback deductions, and unique sequential invoice numbers straight from your live logs into a clean, print/PDF-ready client invoice—eliminating manual Word copy-pasting and embarrassing billing typos.
-2. **Linked `Milestones` & Progress Control:**  
-   Track key project milestones and monthly `% complete` right alongside progress billing and budget variance, so management can answer *"Which job is slipping behind schedule, and is it also drifting over budget?"* in one glance.
-3. **Centralized `Document Register` (Instant Auditability):**  
-   Maintain one searchable index of **drawings, contracts, variations, payment certificates, and invoices** with current status tracking—so when an owner, lender, or auditor asks for a document history, you pull the exact status in 10 seconds instead of digging through email threads.
+> **Browser Demo vs. Workbook Workflow:** In the [Browser Demo](https://hyvoid.github.io/construction-project-management/), you can test a guided preview of Step 4's cross-factor dashboard logic to see how changes in variations, holdbacks, and payment timing affect cash position. Full project setup, baseline entry, weekly operational logs, document indexing, and PDF invoicing (Steps 1–4) require the Complete Offline Excel Workbook.
 
-### Spend Small, Operate Like a Tier-1 Firm
+---
 
-| Option | Typical Cost | The Reality for Small & Growing Teams |
+## The Business Logic & Methodology
+
+### The Industry Logic Behind Construction Cash & Cost Control (and 4 Costly Blind Spots)
+
+> *In construction, paper profit, certified progress, actual cash, and contractual obligations do not move at the same speed.*
+
+Basic bookkeeping tools and disconnected spreadsheets typically report fragments of what *already happened*—often after working capital or project margin has quietly eroded. This workbook embeds four standard construction commercial controls to address the blind spots that most frequently cause stress on active jobs:
+
+#### 1. The "Static Contract" Blind Spot (Change Order Drift)
+- **What happens in practice:** Teams continue measuring `% complete` and remaining billing against the original signed contract—or conversely, treat verbal, unapproved client extras as guaranteed revenue.
+- **Why it fails:** On an illustrative **$400,000** contract with **$30,000** in approved variations and **$15,000** in unapproved site requests, working off a stale baseline distorts earned progress and margin while leaving unapproved scope creep unmonitored.
+- **How the workbook handles it:** Every scope change is logged in `Change Orders` with an explicit approval status and financial impact. Only **approved** variations roll automatically into **Revised Contract Value** (`Original Contract + Approved VOs`); pending requests remain quarantined until signed.
+
+#### 2. The "Invoice = Cash" Blind Spot (The Holdback / Retainage Trap)
+- **What happens in practice:** A PM certifies an illustrative **$50,000** progress claim and treats the full $50,000 as spendable cash for next month's subcontractor bills, while tracking retainage release dates in scattered emails.
+- **Why it fails:** Standard construction contracts withhold **Holdback (Retainage)**—commonly **5% to 10%** of every certified draw—until substantial completion or statutory release. On a $50,000 claim at 10%, **$5,000 remains locked**, creating an immediate working-capital gap and risking missed release claims at closeout.
+- **How the workbook handles it:** Every progress claim automatically separates **Certified Value**, **Holdback Accrued / Released / Remaining**, and **Net Collectible Receivable** (`Certified Amount - Holdback - Prior Receipts`), with dedicated tracking for holdback percentages and release dates.
+
+#### 3. The "Rearview Mirror" Blind Spot (Committed Cost vs. Paid Cost)
+- **What happens in practice:** Teams evaluate budget health by summing contractor and supplier invoices they have *already paid*.
+- **Why it fails:** Contractor invoices and payment certificates often lag **30 to 60 days** behind actual site commitments. Monitoring only paid bills can conceal an illustrative **$18,000** trade overrun until the firm is already legally committed to paying it.
+- **How the workbook handles it:** Each cost category tracks **Budget**, **Approved / Committed Cost**, **Actual Cost**, and **Remaining Budget** side by side so variances surface before new packages are certified or committed.
+
+#### 4. The "Paper Margin" Blind Spot (Cash Timing Mismatch)
+- **What happens in practice:** Because overall gross margin looks healthy on paper, a team approves early material buyouts or optional contractor releases without checking exact client receipt timing.
+- **Why it fails:** Subcontractors commonly expect payment in **15–30 days**, whereas client progress invoices may take **45–60 days** to clear. Even a profitable job can face a liquidity squeeze when payables peak two weeks before client cash arrives.
+- **How the workbook handles it:** Incurred costs, contractor payment approvals, client invoice due dates, and actual receipts feed directly into `Cash Flow` (`Opening Cash + Expected Receipts - Scheduled Payments = Projected Cash Position`), exposing timing gaps weeks ahead.
+
+---
+
+### Why Understanding the Rules Is Easy — But Applying Them Manually Breaks Down
+
+Each rule above is straightforward in isolation. In practice, construction control breaks down in homemade spreadsheets because **one site event triggers multiple downstream financial updates at once**. When a manager is juggling site coordination, bids, and billing, remembering to update every cross-linked tab without double-counting or breaking a `SUM` range becomes fragile:
+
+| Interacting Site Event | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
 |---|---|---|
-| **Enterprise Construction ERP** *(Procore, CMiC, etc.)* | $3,000–$10,000+ / year | Built for 50+ person corporate IT teams; heavy setup, rigid permissions, and recurring per-seat fees when you just need clarity on active jobs. |
-| **Ad-Hoc DIY Spreadsheets** | "Free" (+ 20+ hours of rework per job) | Rebuilt from scratch every project; duplicated data entry, manual Word invoicing, `#REF!` errors, and zero cross-project consistency. |
-| **This Lightweight PMO Workbook** | **Small One-Time Cost** | **Instant standard operating template.** Open it, set your parameters once, and run every future project with crisp dashboards, clean invoices, and zero subscription lock-in. |
+| **Client approves a Change Order** | Trade budget is updated on one sheet, but the billing denominator remains fixed on the original contract—quietly distorting `% complete` and margin. | Approving a record in `Change Orders` automatically updates Revised Contract Value, SOV remaining billing, projected holdback, and `Executive Dashboard` KPIs. |
+| **Certifying monthly Progress Billing (SOV)** | Prior claims get double-counted, holdback is calculated on the wrong base, or manual Word/PDF invoices receive duplicate or skipped invoice numbers. | `Progress Billing` separates cumulative and current-period claims, links holdback rates from `Parameters`, and feeds sequential invoice IDs directly into `Invoice Template`. |
+| **Contractor submits a payment claim** | The claim is re-typed into separate budget and cash sheets—or omitted until paid—leaving management blind to upcoming 30-day cash commitments. | Single entry in `Contractor Payments` links certification status, cost-code remaining budget, and scheduled cash outflow in `Cash Flow`. |
+| **Client delays payment by 2 weeks** | Today's bank balance still looks comfortable, prompting approval of an optional buyout that triggers a cash shortfall two weeks later. | Overdue invoice status in `Client Receipts` updates projected liquidity and reveals the real cash buffer in `Cash Flow`. |
+| **Launching a new project** | Teams duplicate last year's folder, manually delete old rows, and risk leaving stray numbers or broken `#REF!` links behind. | Clean separation of `Parameters`, baseline tabs, and input logs lets you save one reusable master file and initialize new jobs consistently. |
 
 ---
 
-## Built for Construction Management (CM) Workflows — Practical Enough for Any Builder
+### Cross-Factor Control in Action: An Illustrative Month-4 Buyout Decision
 
-Because this system was modeled around real **Construction Management (CM)** commercial requirements—where project progress, contracts, budgets, contractor certifications, client billings, holdbacks, change orders, documents, and cash flow must stay tightly synchronized—it adapts cleanly to both CM and hands-on contracting teams:
+Consider an illustrative **7-month commercial fit-out** entering **Month 4**. A supplier offers a discount if you approve a **$22,000 optional early material buyout** today. Looking only at **$68,000 cash on hand**, **$170,000 remaining to bill**, and a **15% gross margin**, approving the purchase seems safe.
 
-- **Construction Management (CM) Firms & Independent CMs:** Audit contractor progress claims, track certification and approval statuses (including client-direct contractor payments), monitor holdback accruals/releases, manage project documents, and issue clean management fee or progress invoices from one standardized template.
-- **Small & Mid-Sized General Contractors / Independent Builders:** Stop guessing if you can safely fund next month's trade draw, catch cost-code overruns early, and reuse one proven control template across every new build.
-- **First-Time or Growing Project Managers (PMs):** Step straight into an established commercial framework—walk into owner meetings, lender reviews, and leadership check-ins with airtight, executive-ready numbers.
-- **Owner's Representatives & Quantity Surveyors (QS):** Keep an independent verification workbook to cross-check contractor SOV claims, approved VO totals, holdback releases, and milestone progress before authorizing payment.
-- **Specialty Subcontractors:** Track progress claims, withheld holdbacks, overdue client invoices, and upcoming supplier payouts on major prime contracts so earned money never slips through the cracks.
+When the workbook interlocks all commercial factors on one screen, a different picture emerges:
+
+| Decision Factor | Illustrative Project Snapshot | What a Casual Check Sees | What the Interlocked Workbook Reveals |
+|---|---:|---|---|
+| **Revised Contract (Base + Approved VOs)** | **$480,000** | $450K base + $30K approved VOs | True baseline locked (*$18K pending VO excluded until formally approved*). |
+| **Budget vs. Approved / Committed Cost** | **$408K / $312K** | 76.5% committed; $245K paid so far | Trade costs remain within budget—no hidden cost-code overrun yet. |
+| **Certified Progress Billing (SOV)** | **$310,000** | ~65% billed; $170K remaining | Billing pace aligns cleanly with project milestones. |
+| **Holdback / Retainage Withheld (10%)** | **$31,000** | Often omitted in rough cash math | **$31K is earned on paper but locked until statutory/contractual release.** |
+| **Client Cash Actually Received** | **$235,000** | — | Net collectible billed is $279K ($310K − $31K), leaving **$44K still unpaid**. |
+| **Cash on Hand vs. 30-Day Payables** | **$68,000 / $56,000** | "$68K in the bank feels comfortable" | Only a **$12,000 safety buffer** remains if the client's $44K draw slips by 2 weeks. |
+
+**Decision supported:** Approving the $22,000 buyout immediately would push near-term outflows to **$78,000** against **$68,000** in cash—creating a **-$10,000 shortfall** if the $44K client receipt clears slightly late. Instead of risking a cash crunch, the PM holds the optional buyout until the client payment lands.
 
 ---
 
-## Honest Tool Boundaries: What Excel Solves Better (And What It Intentionally Leaves Out)
+### Everyday DIY Spreadsheets vs. This Workbook
 
-We believe real professional trust starts with honesty. No single Excel workbook should pretend to replace a $50,000 enterprise ERP. We intentionally engineered this system around the **80% of repetitive, high-stakes project control work where Excel is faster, lighter, and more cost-effective than heavy SaaS**—and clearly drew the line where Excel should stop:
+| Real-World Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+|---|---|---|
+| **Cross-tab consistency on recurring updates** | Budget, billing, holdback, and cash flow live in separate tabs or files updated manually, increasing copy-paste rework and reconciliation time. | Uses a unified 14-module single-entry data model where inputs flow automatically into schedules, cash forecasts, and KPI dashboards. |
+| **Client progress invoicing** | Re-typing cumulative claims, retainage deductions, and invoice numbers into separate Word or spreadsheet templates each month. | Auto-populates a print/PDF-ready `Invoice Template` with sequential numbering directly from verified `Progress Billing` and `Holdback` records. |
+| **Reusing standards across multiple projects** | Stripping out old numbers from a prior job's file, often leaving inconsistent layouts, ad-hoc formulas, or missing checks across projects. | Stores company settings in `Parameters` so one master workbook can be duplicated cleanly for every new build. |
+| **Document & audit readiness** | Searching through email threads and local folders when an owner, lender, or partner asks for variation or certificate status. | Provides a built-in `Document Register` linked to project workflows for quick status lookup. |
+| **Software overhead vs. enterprise ERP** | Enterprise platforms (e.g., Procore, CMiC) require recurring annual subscriptions, IT onboarding, and per-seat fees that exceed small-team needs; DIY sheets cost time in ongoing maintenance. | Delivers a structured, offline Excel control system for a one-time purchase with no subscription lock-in, while keeping final approvals and file governance under your team's direct control. |
+
+---
+
+## Who Uses It & Supported Scenarios
+
+### Intended Users
+- **Construction Management (CM) Firms & Independent CMs:** Review contractor progress claims, track certification and approval statuses (including client-direct contractor payments), monitor holdback accruals and releases, maintain project document logs, and issue clean progress or management invoices.
+- **Small & Mid-Sized General Contractors / Independent Builders:** Monitor whether upcoming cash covers next month's trade draws, catch cost-code overruns early, and standardize controls across projects from **$50K remodels to $5M+ builds**.
+- **Project Managers (PMs):** Step into a repeatable commercial reporting framework for owner meetings, lender reviews, and leadership check-ins.
+- **Owner's Representatives & Quantity Surveyors (QS):** Maintain an independent verification workbook to cross-check contractor SOV claims, approved VO totals, holdback balances, and milestone progress before authorizing payment.
+- **Specialty Subcontractors:** Track progress claims, withheld holdbacks, overdue client invoices, and upcoming supplier payouts on major prime contracts.
+
+### Scope & Honest Tool Boundaries
+
+This workbook focuses on the recurring project control and cash flow tasks where Excel is fast, transparent, and cost-effective, and leaves enterprise multi-user IT workflows intentionally out of scope:
 
 | Capability / Business Need | Fit Level | How It Works in Practice |
 |---|---|---|
-| **Budget vs. Actual, Progress Billing, Holdback, Change Orders, Cash Flow, Contractor & Client Payment Registers, Auto-Numbered Invoice Template, Document Register, Executive Dashboard & Reusable Project Template** | **Solved Cleanly by This Workbook** | Pre-wired unified data model—single entry updates all calculations, dashboards, and print-ready invoice templates automatically. |
-| **Simultaneous Multi-User Editing & Formal Multi-Step Approval Chains** | **Best Handled With Simple Team Rules** | Assign one primary file owner (or use standard OneDrive/SharePoint check-in) and log finalized approval statuses once signed off by email/meeting. |
-| **Live Corporate ERP Sync, Automated Cloud Document Versioning & Legal E-Signatures** | **Intentionally Out of Scope** | Keep signed PDFs in your normal cloud folder (indexed via our `Document Register`) and use dedicated e-sign tools. If you need 30+ concurrent field users with enterprise ERP sync, choose a full SaaS platform. |
+| **Budget vs. Actual, Progress Billing, Holdback, Change Orders, Cash Flow, Contractor & Client Payment Registers, Auto-Numbered Invoice Template, Document Register, Executive Dashboard & Reusable Project Template** | **Solved Cleanly by This Workbook** | Pre-wired unified data model—single entry updates calculations, dashboards, and print-ready invoice templates automatically. |
+| **Multi-User Coordination & Approval Workflows** | **Handled With Simple Team Rules** | Assign one primary file owner (or use standard OneDrive/SharePoint check-in) and log finalized approval statuses once signed off by email or meeting. |
+| **Live Corporate ERP Sync, Automated Cloud Document Versioning & Legal E-Signatures** | **Intentionally Out of Scope** | Keep signed PDFs in your normal cloud folder (indexed via `Document Register`) and use dedicated e-sign tools. Teams needing 30+ concurrent field users with live ERP sync should choose a full SaaS platform. |
 
-*By keeping this workbook strictly focused on what Excel does best, it stays fast, transparent, zero-maintenance, and immediately usable by everyday teams—without IT overhead.*
-
----
-
-## Common Questions Before You Download (Beginner-Friendly FAQ)
-
-- **Do I need advanced Excel skills or an accounting background?**  
-  No. Input tabs are cleanly separated from calculation logic and dashboards. If you can enter numbers into a table and pick from dropdown menus, you can start running a live project in one afternoon.
-- **How does Invoice Generation work—does it export PDFs automatically?**  
-  The workbook automatically generates unique invoice numbers, pulls live progress billing and holdback math into a formatted `Invoice Template`, and readies it for instant printing or **Save as PDF** using standard Microsoft Excel / Office features (no complex macros that trigger corporate security blocks).
-- **Can I reuse this for all my future projects?**  
-  Yes—that is the core design purpose. Save a clean master copy with your company defaults in `Parameters`, then duplicate the file whenever you launch a new project (from **$50K remodels up to $5M+ builds**) to build a consistent company-wide PMO standard.
-- **Do I have to use CSI MasterFormat cost codes?**  
-  Not at all. Use standard CSI codes if you already have them, or enter your own plain-English trade categories (Demolition, Concrete, Framing, MEP, Finishes)—every budget variance and dashboard updates automatically.
-- **Is it 100% offline with zero monthly fees? What about updates and bug fixes?**  
-  Yes. You get a standard unlocked `.xlsx` file for **Microsoft Excel** (Windows & Mac) so your bids, vendor rates, and margins stay private on your device forever. As a core **Theseus Workshop flagship product**, it is actively maintained and refined based on real user feedback.
+### Practical Questions Before You Start
+- **Excel skill level:** Input sheets are cleanly separated from calculation logic and dashboards. If you can enter numbers into tables and select from dropdown menus, you can operate the workbook without an accounting background.
+- **Invoicing & PDF export:** `Invoice Template` auto-populates sequential invoice numbers, billing totals, and holdback deductions for printing or **Save as PDF** via standard Microsoft Excel features (no complex macros that trigger security blocks).
+- **Cost code flexibility:** Works with standard CSI MasterFormat codes or your own plain-English trade categories (e.g., Demolition, Concrete, Framing, MEP, Finishes).
+- **Platform compatibility:** Standard unlocked `.xlsx` workbook for **Microsoft Excel** on Windows and Mac.
 
 ---
 
-## Try the Free Demo or Get the Complete Ready-to-Use Workbook
-
-| What You Get | Free Interactive Web Demo | **Complete Offline Excel Workbook (Lightweight PMO)** |
-|---|---|---|
-| **Best For** | 60-second test drive of the dashboard & cross-factor logic | Standardizing real active & future projects from contract award to closeout |
-| **Full 14-Module System** | Interactive KPI & dashboard preview only | Full unlocked `.xlsx` workbook (Parameters, Setup, Budget, Actuals, Milestones, Progress Billing, Holdback, Change Orders, Contractor & Client Payments, Cash Flow, Document Register, Invoice Template & Executive Dashboard) |
-| **Reusable Across Projects** | Resets in browser | **Save locally & reuse across unlimited projects**—zero seat limits or renewals |
-| **Privacy & Ownership** | Browser preview session | **100% local offline file**—sensitive pricing, margins & vendor terms never leave your PC |
-| **Cost & Guarantee** | Free in browser | **Small one-time payment** (instant download · backed by a **30-day money-back guarantee**) |
-
-> ### Ready to Trade Spreadsheet Chaos for Calm, Repeatable Project Control?
->
-> - 👉 **Get the Complete Offline Excel Workbook:** [**See Full Walkthrough, Pricing & Instant Download on Theseus Workshop**](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management) *(One-Time Purchase · Reusable Across Unlimited Projects · 30-Day Money-Back Guarantee)*
-> - 🌐 **Still Exploring? Test the Logic Free First:** [**Open the 60-Second Interactive Web Demo**](https://hyvoid.github.io/construction-project-management/)
-
----
-
-## Why I Built This: Regaining Calm Control When Wearing Five Hats
-
-In a small or growing construction business, "Project Manager" rarely means managing one neat checklist.
-
-During peak seasons, you are wearing five hats at once—coordinating trades on site, certifying contractor progress claims, chasing overdue client draws, organizing drawings and change orders, and pricing new bids late at night.
-
-I built this workbook after hitting the exact breaking point of that season. When you are stretched that thin, it is impossible to hold an entire project's interlocking financial picture in your head—and even worse to rebuild your tracking sheets from scratch every time a new job starts. The heaviest stress does not come from hard work on site; it comes from **flying blind**. When a client, lender, or partner asks about a budget variance, a holdback release, or an unpaid invoice, you should not have to burn your evening digging through scattered folders and fragile spreadsheets.
-
-I could not reduce the workload on site, so I standardized the control system behind it. Enter each fact once, open one dashboard in 60 seconds, and make your next commercial decision with calm confidence.
-
----
-
-## Built by Theseus Workshop: Expert Industry Logic, Made Practical for Everyday Operators
-
-**Theseus Workshop** was founded with one simple mission: **turn expert-level commercial and engineering frameworks into lightweight, ready-to-use Excel decision toolkits that small businesses, independent operators, and growing teams can put to work immediately.**
-
-Across **Construction, Supply Chain, Cash Flow Management, Lean Production, and Compliance**, we package multi-variable domain rules into clean, transparent spreadsheets—so you can spend a little to solve high-stakes business decisions, achieve big-company operational clarity, and skip enterprise software bloat.
-
-### Want to Test Our Offline Excel Craftsmanship Free First?
-If you want to experience how our Microsoft Excel workbooks feel on your own computer before purchasing, grab our [**Free Monthly Construction CVR & Accruals Excel Template ($0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_pm_readme_crosslink). Here is how the two tools complement each other:
-
-| Decision Need | Free Monthly CVR & Accruals Template (*Month-End Profit Audit*) | **This Workbook: Construction Management & Cash Flow PMO** (*Weekly Execution System*) |
-|---|---|---|
-| **Primary Job** | Audit month-end profit reality, unbilled site accruals & margin drift | Run weekly budget control, milestones, VOs, progress billing, holdbacks, invoicing & cash flow |
-| **Contract & VOs** | Risk-weights pending variation claims at month-end cut-off | Tracks original contract, approved VOs, revised value & remaining balance |
-| **Billing & Cash** | Focuses on certified value vs. cost accrual health | Automates SOV billing, holdback releases, auto-numbered invoices, AP/AR & cash forecast |
-| **Best Used When** | Closing the month & checking true profit before leadership reviews | Standardizing active project delivery every week from award to closeout |
-
-### Explore More Ready-to-Use Decision Toolkits From Theseus Workshop
-Browse our complete library spanning **construction, cash flow, supply chain, lean manufacturing, and compliance** on **[theseusworkshop.com](https://theseusworkshop.com/)**:
-
-**Active Project & Commercial Control**
-- 🎁 **[Construction Monthly CVR & Accruals Excel Template (Free · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — Reconcile certified value, unbilled site accruals, variation risk, and EAC profit forecasts at month-end.
-- **[AIA Construction Cost Tracker Excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compare construction estimates against actual costs throughout delivery using AIA-standard formats.
-
-**Pre-Construction, Takeoffs & Tender Estimating**
-- **[Construction Estimating Workbook](https://github.com/HyVoid/construction-estimating)** — Standardize tender estimating and turn completed bids into reusable cost libraries.
-- **[Residential BOQ & Budget Template](https://github.com/HyVoid/residential-boq-template)** — Estimate residential builds from BOQ takeoffs and rates while tracking budgets against actual spend.
-- **[Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculate foundation concrete volumes, formwork, earthwork, bar bending schedules (BBS), and BOQ bid values from structural dimensions.
-- **[Tunnel Cost Estimator & BOQ Excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estimate drill-and-blast tunnel excavation, support, equipment, and labor into a complete BOQ.
-
-**Engineering & Industrial Decision Tools**
-- **[Industrial Energy TCO Calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compare industrial energy sources on a true useful-energy lifecycle TCO basis.
-- **[DIN 743 Shaft Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Apply DIN 743 shaft strength calculation standards to engineering design decisions.
-
----
-
-## Technical Details, 14-Module Architecture & Built-In Data Guardrails
+## Technical Details
 
 <details>
-<summary><strong>Click to expand: Complete 14-Worksheet Map, Formula Reference, Validation Guardrails & Static Tab Preview (For Technical Reviewers & Excel Practitioners)</strong></summary>
-
-### Read-Only Tab Structure Preview (Layout Map Only)
-
-
----
+<summary><strong>Expand Technical Reference: 14-Worksheet Architecture, Core Formula Reference, Built-In Validation Guardrails & Browser Demo Scope</strong></summary>
 
 ### Complete 14-Worksheet Architecture (Unified Data Model)
 
-The workbook enforces a strict **Configuration -> Master/Baseline -> Operational Logs (Single Entry) -> Automated Calculation & Executive Outputs** separation so every data point is entered once and flows cleanly across all reports.
+The Excel workbook enforces a strict **Configuration → Baseline & Plan → Operational Logs (Single Entry) → Financial Synthesis & Executive Outputs** separation so every data point is entered once and flows cleanly across reports.
 
 | Layer | Worksheet Module | Core Responsibility |
 |---|---|---|
@@ -271,22 +206,16 @@ The workbook enforces a strict **Configuration -> Master/Baseline -> Operational
 
 ### Core Formula Reference
 
-<details>
-<summary><strong>Project Setup & Contract Management</strong></summary>
-
+#### Project Setup & Contract Management
 | Formula / Logic | Purpose |
 |---|---|
 | Structured References | Maintain dynamic project tables without manual range updates as rows expand. |
-| XLOOKUP | Retrieve client, vendor, cost code, and contract parameters cleanly across worksheets. |
-| IF / IFERROR | Handle incomplete project records gracefully without breaking downstream summaries. |
-| SUMIFS | Aggregate values dynamically by cost code, billing period, contractor, or status. |
+| `XLOOKUP` | Retrieve client, vendor, cost code, and contract parameters cleanly across worksheets. |
+| `IF` / `IFERROR` | Handle incomplete project records gracefully without breaking downstream summaries. |
+| `SUMIFS` | Aggregate values dynamically by cost code, billing period, contractor, or status. |
 | Dynamic Named Ranges | Support scalable, reusable reporting across projects of varying sizes. |
 
-</details>
-
-<details>
-<summary><strong>Budget, Milestones & Cost Control</strong></summary>
-
+#### Budget, Milestones & Cost Control
 | Formula / Logic | Purpose |
 |---|---|
 | Budget Variance | Automatically compare approved/revised budget against actual and committed costs. |
@@ -295,11 +224,7 @@ The workbook enforces a strict **Configuration -> Master/Baseline -> Operational
 | Percentage Complete | Link schedule milestones and certified work against contract and budget baselines. |
 | Conditional Formatting | Highlight budget overruns, overdue invoices, and exceptions automatically. |
 
-</details>
-
-<details>
-<summary><strong>Progress Billing, Holdback & Auto-Invoicing</strong></summary>
-
+#### Progress Billing, Holdback & Auto-Invoicing
 | Formula / Logic | Purpose |
 |---|---|
 | Revised Contract Value | `Original Contract + Approved Change Orders` |
@@ -308,11 +233,7 @@ The workbook enforces a strict **Configuration -> Master/Baseline -> Operational
 | Outstanding Receivable | `Certified Amount - Holdback - Cash Received` |
 | Auto Invoice Numbering | Structured sequential invoice ID generation feeding directly into `Invoice Template`. |
 
-</details>
-
-<details>
-<summary><strong>Cash Flow & Executive Dashboard</strong></summary>
-
+#### Cash Flow & Executive Dashboard
 | Formula / Logic | Purpose |
 |---|---|
 | Monthly Cash Movement | `Opening Cash + Client Receipts - Contractor & Cost Payments` |
@@ -320,16 +241,14 @@ The workbook enforces a strict **Configuration -> Master/Baseline -> Operational
 | AP / AR Summaries | Consolidate contractor payment statuses and client overdue balances automatically. |
 | Dynamic Charts & KPI Cards | Present contract value, budget health, holdbacks, receivables, and cash runway on one screen. |
 
-</details>
-
 ---
 
-### Built-In Validation Guardrails (Error Prevention for Non-Excel Experts)
+### Built-In Validation Guardrails
 
 | Field | Validation Rule | Error Behavior |
 |---|---|---|
 | Project ID / Invoice No. | Required and unique. | Duplicate IDs trigger validation warnings to prevent billing conflicts. |
-| Cost Code | Must exist in the master Budget / Cost Code table. | Invalid codes are blocked from corrupting downstream summaries. |
+| Cost Code | Must exist in the master `Budget` / Cost Code table. | Invalid codes are blocked from corrupting downstream summaries. |
 | Contract Value | Must be greater than zero. | Financial summaries remain guarded until valid baseline data is entered. |
 | Budget Amount | Cannot be negative. | Negative entries are highlighted immediately for review. |
 | Change Order Status | Only formally approved variations adjust revised contract value. | Pending variations are quarantined automatically. |
@@ -339,40 +258,66 @@ The workbook enforces a strict **Configuration -> Master/Baseline -> Operational
 | Contractor / Vendor | Must match registered master data. | Lookup mismatches are prevented at entry via dropdown validation. |
 | Client Receipt | Cannot exceed outstanding receivable balance. | Over-collections are flagged immediately for reconciliation. |
 
+---
+
+### Browser Demo Scope & Technical Boundary
+
+The [GitHub Pages Browser Demo](https://hyvoid.github.io/construction-project-management/) is a lightweight, self-contained interactive walkthrough designed to illustrate the workbook's cross-factor financial logic (contract revisions, holdbacks, receivables, and cash runway). It intentionally omits the full 14-worksheet relational tables, persistent project saving, custom cost-code registers, document register, and print-ready auto-numbered invoice output contained in the offline `.xlsx` workbook.
+
 </details>
+
+---
+
+## Questions, Feedback & Ongoing Product Updates
+
+This workbook is maintained and refined through real-world construction project use and user feedback. You can ask workflow questions, suggest improvements, report technical issues, or follow updates through the channels below:
+
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-project-management-excel/issues/new?template=bug-report.yml) *(include the affected workflow, Excel version/OS, and steps to reproduce)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy & safe examples reminder: Share anonymized or synthetic sample data only. Do not publish client, contractor, supplier, property-owner, employee, contract, payment, or other confidential business information in public GitHub Issues or Discussions, and do not attach unredacted accounting exports, bank statements, invoices, contracts, or complete operational datasets. Column names, fabricated sample rows, exact error messages, and expected-versus-actual results are usually sufficient to reproduce a problem. For the free browser demo, do not enter confidential production data unless you have independently reviewed its current privacy and data-handling information; this README does not claim that browser data is processed only on your device or is never transmitted or retained.*
 
 ---
 
 ## About Theseus Workshop
 
-**Professional Knowledge, Made Practical.**  
-*Practical Tools. Clear Decisions. Less Repetitive Work.*
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-This toolkit is **Made by Theseus Workshop** — a curated workshop guided by a simple creed: *Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-Across construction and project controls, inventory and supply chain, finance and cash flow, lean production, and compliance, we turn multi-variable domain methods into lightweight, transparent tools that working teams can actually put to use.
+- **Get this tool:** [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/ftbvja?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=construction-project-management)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-- 🧭 **Explore more practical tools:** [Theseus Workshop](https://theseusworkshop.com) | [More GitHub Repositories](https://github.com/HyVoid)
+### Companion Tools
 
-## Ongoing Support, Bug Fixes & Product Updates
+These related construction toolkits cover adjacent stages of the project lifecycle—from pre-construction estimating to month-end commercial profit audits:
 
-As a flagship **Theseus Workshop** product, this workbook is actively maintained and continuously refined based on real-world user feedback. Use the channels below so we can resolve issues quickly and keep your workflow running smoothly:
+- **[Construction Monthly CVR & Accruals Excel Template (Free · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — Complements weekly PMO execution with a dedicated month-end Cost Value Reconciliation (CVR) audit for unbilled site accruals, risk-weighted variations, and Estimate at Completion (EAC) profit forecasts.
+- **[AIA Construction Cost Tracker Excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compares construction estimates against actual costs throughout delivery using AIA-standard cost-tracking formats.
+- **[Construction Estimating Workbook](https://github.com/HyVoid/construction-estimating)** — Standardizes pre-construction tender estimating and turns completed bids into reusable cost libraries before project award.
+- **[Residential BOQ & Budget Template](https://github.com/HyVoid/residential-boq-template)** — Estimates residential builds from BOQ takeoffs and rates to establish the initial trade budget baseline.
+- **[Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculates foundation concrete volumes, formwork, earthwork, bar bending schedules (BBS), and BOQ bid values from structural dimensions.
 
-- **Report a reproducible technical issue:** [Open a bug report](https://github.com/HyVoid/construction-project-management-excel/issues/new?template=bug-report.yml). Include the affected workflow, Excel version/OS, and steps to reproduce.
-- **Ask a usage question:** [Theseus Workshop Community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Suggest an improvement or discuss a use case:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Follow product announcements & updates:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-### Privacy & Safe Examples
-
-Do not publish customer, supplier, employee, property-owner, traveler, tenant, transaction, booking, payment, or other confidential business information in public GitHub Issues or Discussions. Do not attach unredacted accounting exports, bank statements, invoices, contracts, identity documents, credentials, or complete operational datasets.
-
-Use synthetic examples wherever possible. If a real-world example is necessary, remove direct and indirect identifiers and commercially sensitive values. Column names, fabricated sample rows, approximate row counts, exact error messages, and expected-versus-actual results are usually enough to reproduce a problem.
-
-For any free browser-based demo, do not upload production data until you have independently reviewed the demo's current privacy and data-handling information and confirmed that its use is appropriate. This README does not claim that browser data is processed only on your device or is never transmitted or retained.
+---
 
 ## License
 
-The documentation and web demo source code in this repository are licensed under the **Apache License 2.0** (see the accompanying **LICENSE** file for full terms).
+The documentation and browser demo source code in this repository are licensed under the **Apache License 2.0** (see the accompanying [LICENSE](LICENSE) file for full terms).
 
-For licensing terms covering the full commercial offline `.xlsx` workbook available through Theseus Workshop, please refer to the product page at checkout.
+The complete commercial offline `.xlsx` workbook available through Theseus Workshop is governed by separate commercial license terms presented on the product page at checkout.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project planning clearer, smoother, and more rewarding.
