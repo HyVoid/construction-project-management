@@ -274,7 +274,7 @@ This workbook is maintained and refined through real-world construction project 
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-project-management-excel/issues/new?template=bug-report.yml) *(include the affected workflow, Excel version/OS, and steps to reproduce)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-project-management/issues/new?template=bug-report.yml) *(include the affected workflow, Excel version/OS, and steps to reproduce)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy & safe examples reminder: Share anonymized or synthetic sample data only. Do not publish client, contractor, supplier, property-owner, employee, contract, payment, or other confidential business information in public GitHub Issues or Discussions, and do not attach unredacted accounting exports, bank statements, invoices, contracts, or complete operational datasets. Column names, fabricated sample rows, exact error messages, and expected-versus-actual results are usually sufficient to reproduce a problem. For the free browser demo, do not enter confidential production data unless you have independently reviewed its current privacy and data-handling information; this README does not claim that browser data is processed only on your device or is never transmitted or retained.*
@@ -295,7 +295,7 @@ Theseus Workshop turns established business and operational logic into practical
 These related construction toolkits cover adjacent stages of the project lifecycle—from pre-construction estimating to month-end commercial profit audits:
 
 - **[Construction Monthly CVR & Accruals Excel Template (Free · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — Complements weekly PMO execution with a dedicated month-end Cost Value Reconciliation (CVR) audit for unbilled site accruals, risk-weighted variations, and Estimate at Completion (EAC) profit forecasts.
-- **[AIA Construction Cost Tracker Excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compares construction estimates against actual costs throughout delivery using AIA-standard cost-tracking formats.
+- **[AIA Construction Cost Tracker Excel](https://github.com/HyVoid/AIA-Construction-Estimating)** — Compares construction estimates against actual costs throughout delivery using AIA-standard cost-tracking formats.
 - **[Construction Estimating Workbook](https://github.com/HyVoid/construction-estimating)** — Standardizes pre-construction tender estimating and turns completed bids into reusable cost libraries before project award.
 - **[Residential BOQ & Budget Template](https://github.com/HyVoid/residential-boq-template)** — Estimates residential builds from BOQ takeoffs and rates to establish the initial trade budget baseline.
 - **[Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculates foundation concrete volumes, formwork, earthwork, bar bending schedules (BBS), and BOQ bid values from structural dimensions.
