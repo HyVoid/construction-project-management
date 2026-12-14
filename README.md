@@ -297,7 +297,7 @@ These related construction toolkits cover adjacent stages of the project lifecyc
 - **[Construction Monthly CVR & Accruals Excel Template (Free · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — Complements weekly PMO execution with a dedicated month-end Cost Value Reconciliation (CVR) audit for unbilled site accruals, risk-weighted variations, and Estimate at Completion (EAC) profit forecasts.
 - **[AIA Construction Cost Tracker Excel](https://github.com/HyVoid/AIA-Construction-Estimating)** — Compares construction estimates against actual costs throughout delivery using AIA-standard cost-tracking formats.
 - **[Construction Estimating Workbook](https://github.com/HyVoid/construction-estimating)** — Standardizes pre-construction tender estimating and turns completed bids into reusable cost libraries before project award.
-- **[Residential BOQ & Budget Template](https://github.com/HyVoid/residential-boq-template)** — Estimates residential builds from BOQ takeoffs and rates to establish the initial trade budget baseline.
+- **[Residential BOQ & Budget Template](https://github.com/HyVoid/Residential-Construction-Estimating)** — Estimates residential builds from BOQ takeoffs and rates to establish the initial trade budget baseline.
 - **[Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculates foundation concrete volumes, formwork, earthwork, bar bending schedules (BBS), and BOQ bid values from structural dimensions.
 
 ---
