@@ -298,7 +298,7 @@ These related construction toolkits cover adjacent stages of the project lifecyc
 - **[AIA Construction Cost Tracker Excel](https://github.com/HyVoid/AIA-Construction-Estimating)** — Compares construction estimates against actual costs throughout delivery using AIA-standard cost-tracking formats.
 - **[Construction Estimating Workbook](https://github.com/HyVoid/construction-estimating)** — Standardizes pre-construction tender estimating and turns completed bids into reusable cost libraries before project award.
 - **[Residential BOQ & Budget Template](https://github.com/HyVoid/Residential-Construction-Estimating)** — Estimates residential builds from BOQ takeoffs and rates to establish the initial trade budget baseline.
-- **[Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculates foundation concrete volumes, formwork, earthwork, bar bending schedules (BBS), and BOQ bid values from structural dimensions.
+- **[Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit](https://github.com/HyVoid/Construction-Foundation-Quantity-Takeoff)** — Calculates foundation concrete volumes, formwork, earthwork, bar bending schedules (BBS), and BOQ bid values from structural dimensions.
 
 ---
 
